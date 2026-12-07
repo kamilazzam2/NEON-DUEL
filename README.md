@@ -4,16 +4,6 @@ Game light-cycle duel dua pemain untuk FPGA Zynq-7000. Kedua pemain bergerak ter
 
 Mesin game dijelaskan dalam VHDL di Programmable Logic (PL). Aplikasi C pada prosesor ARM di Processing System (PS) membaca keadaan game melalui AXI GPIO, menggambar arena di terminal UART, dan meneruskan input keyboard. Tampilan berbasis karakter/warna ANSI dapat dibuka lewat PuTTY.
 
-## Status versi ini
-
-**Baseline source dari dokumen rancangan, bukan salinan terverifikasi dari workspace Vivado/Vitis terbaru.** Kode VHDL dan C dipisahkan dari dokumen `Ide_FinPro_PSD_NeonDuel_Zybo.md`. Tidak ada klaim bahwa masalah boot/layar kosong pada board sudah diperbaiki.
-
-- Tersedia: 9 modul VHDL, 3 testbench, aplikasi C, dua profil constraints, dan panduan integrasi.
-- Pemisahan source dan kelengkapan paket diperiksa secara statis; simulasi HDL, build Vitis, sintesis dan pengujian board belum dijalankan ulang untuk paket ini.
-- File `system.bd`, export `system_bd.tcl`, wrapper dan linker script aktual harus diambil dari proyek lokal atau dihasilkan lewat alur yang dijelaskan. File tersebut tidak dipalsukan dalam paket ini.
-- Model board fisik belum dikonfirmasi. **ZYBO original dan Zybo Z7-10 memakai preset PS serta constraints berbeda.** Pilih satu yang sesuai papan sebelum implementasi.
-- Jika source lokal kelompok sudah lebih baru, gunakan source lokal tersebut untuk menggantikan baseline ini setelah dibandingkan.
-
 ## Fitur yang dirancang
 
 - Arena 32 × 32, isi sel 2 bit, kebutuhan data 256 byte sebelum alokasi blok BRAM.
