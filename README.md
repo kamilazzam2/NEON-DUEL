@@ -96,17 +96,6 @@ Mesin game dijelaskan dalam VHDL di Programmable Logic (PL). Aplikasi C pada pro
 
 Di Vivado, jalankan `hardware/scripts/run_sim.tcl` dari Tcl Console sesuai [panduan simulasi](docs/TESTING.md). Runner GHDL opsional tersedia; memerlukan instalasi GHDL sendiri.
 
-## Dokumentasi lain
-
-- [Pilihan board dan perbedaan pin](docs/BOARD_SELECTION.md)
-- [Peta komunikasi PS–PL](docs/PROTOCOL.md)
-- [Kendala dan diagnosis](docs/TROUBLESHOOTING.md)
-- [Pembagian commit dan push manual](docs/COMMIT_PUSH.md)
-- [Asal source dan perubahan paket](docs/PROVENANCE.md)
-
-## Kontributor dan lisensi
-
-Isi nama anggota serta pembagian kontribusi setelah disepakati kelompok. Paket ini tidak mengarang kontribusi tiap anggota. Lisensi distribusi proyek belum dipilih; menambahkan repository bukan otomatis memberikan lisensi open-source.
 
 ## Referensi
 
