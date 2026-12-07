@@ -1,0 +1,10 @@
+* text=auto
+*.vhd text eol=lf
+*.xdc text eol=lf
+*.tcl text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.bd text eol=lf

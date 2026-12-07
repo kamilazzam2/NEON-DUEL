@@ -1,0 +1,33 @@
+# Vivado generated state; keep source VHDL, XDC, BD and Tcl.
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.rpt
+# Local build/workspace files. Keep portable scripts, not machine paths.
+build/
+_ide/
+.metadata/
+Debug/
+Release/
+*.o
+*.obj
+*.elf
+*.elf.size
+*.bit
+*.bin
+*.xsa
+*.dcp
+work-obj*.cf
+# These outputs can be attached to a versioned GitHub Release after validation.
+# Do not ignore *.vhd, *.xdc, *.bd, *.tcl, *.c or *.h.
+Thumbs.db
+.DS_Store
